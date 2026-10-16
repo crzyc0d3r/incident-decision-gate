@@ -1,0 +1,457 @@
+[
+  {
+    "id": "payments-low-confidence",
+    "alert": "Synthetic payment failures require investigation.",
+    "tools": {
+      "inspect_logs": {
+        "summary": "Synthetic payment errors increased after a deployment.",
+        "error_rate": 0.12
+      },
+      "check_deployment": {
+        "summary": "Synthetic deployment version example-v2.",
+        "deployment_id": "example-v2"
+      },
+      "check_service_health": {
+        "summary": "Synthetic health probe confirms failed customer checkouts.",
+        "customers_affected": true,
+        "healthy": false
+      }
+    },
+    "responses": [
+      {
+        "model": "scripted-fixture",
+        "answers": {
+          "owner_team": {
+            "type": "choice",
+            "choice": "payments",
+            "confidence": 0.95,
+            "probabilities": {
+              "payments": 0.95,
+              "platform": 0.01666667,
+              "security": 0.01666667,
+              "support": 0.01666667
+            }
+          },
+          "severity": {
+            "type": "choice",
+            "choice": "high",
+            "confidence": 0.9,
+            "probabilities": {
+              "low": 0.03333333,
+              "medium": 0.03333333,
+              "high": 0.9,
+              "critical": 0.03333333
+            }
+          },
+          "customers_affected": {
+            "type": "noul",
+            "noul": 0.95
+          },
+          "needs_evidence": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "human_takeover": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "next_action": {
+            "type": "choice",
+            "choice": "page_team",
+            "confidence": 0.62,
+            "probabilities": {
+              "inspect_logs": 0.076,
+              "check_deployment": 0.076,
+              "check_service_health": 0.076,
+              "page_team": 0.62,
+              "request_human_review": 0.076,
+              "stop": 0.076
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      },
+      {
+        "model": "scripted-fixture",
+        "answers": {
+          "owner_team": {
+            "type": "choice",
+            "choice": "payments",
+            "confidence": 0.95,
+            "probabilities": {
+              "payments": 0.95,
+              "platform": 0.01666667,
+              "security": 0.01666667,
+              "support": 0.01666667
+            }
+          },
+          "severity": {
+            "type": "choice",
+            "choice": "high",
+            "confidence": 0.9,
+            "probabilities": {
+              "low": 0.03333333,
+              "medium": 0.03333333,
+              "high": 0.9,
+              "critical": 0.03333333
+            }
+          },
+          "customers_affected": {
+            "type": "noul",
+            "noul": 0.95
+          },
+          "needs_evidence": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "human_takeover": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "next_action": {
+            "type": "choice",
+            "choice": "page_team",
+            "confidence": 0.5,
+            "probabilities": {
+              "inspect_logs": 0.1,
+              "check_deployment": 0.1,
+              "check_service_health": 0.1,
+              "page_team": 0.5,
+              "request_human_review": 0.1,
+              "stop": 0.1
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "recovered-service",
+    "alert": "Synthetic platform latency recovered after a deployment.",
+    "tools": {
+      "inspect_logs": {
+        "summary": "Synthetic payment errors increased after a deployment.",
+        "error_rate": 0.12
+      },
+      "check_deployment": {
+        "summary": "Synthetic deployment version example-v2.",
+        "deployment_id": "example-v2"
+      },
+      "check_service_health": {
+        "summary": "Synthetic probes are healthy.",
+        "customers_affected": false,
+        "healthy": true
+      }
+    },
+    "responses": [
+      {
+        "model": "scripted-fixture",
+        "answers": {
+          "owner_team": {
+            "type": "choice",
+            "choice": "platform",
+            "confidence": 0.95,
+            "probabilities": {
+              "payments": 0.01666667,
+              "platform": 0.95,
+              "security": 0.01666667,
+              "support": 0.01666667
+            }
+          },
+          "severity": {
+            "type": "choice",
+            "choice": "high",
+            "confidence": 0.9,
+            "probabilities": {
+              "low": 0.03333333,
+              "medium": 0.03333333,
+              "high": 0.9,
+              "critical": 0.03333333
+            }
+          },
+          "customers_affected": {
+            "type": "noul",
+            "noul": 0.1
+          },
+          "needs_evidence": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "human_takeover": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "next_action": {
+            "type": "choice",
+            "choice": "check_deployment",
+            "confidence": 0.94,
+            "probabilities": {
+              "inspect_logs": 0.012,
+              "check_deployment": 0.94,
+              "check_service_health": 0.012,
+              "page_team": 0.012,
+              "request_human_review": 0.012,
+              "stop": 0.012
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      },
+      {
+        "model": "scripted-fixture",
+        "answers": {
+          "owner_team": {
+            "type": "choice",
+            "choice": "platform",
+            "confidence": 0.95,
+            "probabilities": {
+              "payments": 0.01666667,
+              "platform": 0.95,
+              "security": 0.01666667,
+              "support": 0.01666667
+            }
+          },
+          "severity": {
+            "type": "choice",
+            "choice": "high",
+            "confidence": 0.9,
+            "probabilities": {
+              "low": 0.03333333,
+              "medium": 0.03333333,
+              "high": 0.9,
+              "critical": 0.03333333
+            }
+          },
+          "customers_affected": {
+            "type": "noul",
+            "noul": 0.1
+          },
+          "needs_evidence": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "human_takeover": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "next_action": {
+            "type": "choice",
+            "choice": "check_service_health",
+            "confidence": 0.94,
+            "probabilities": {
+              "inspect_logs": 0.012,
+              "check_deployment": 0.012,
+              "check_service_health": 0.94,
+              "page_team": 0.012,
+              "request_human_review": 0.012,
+              "stop": 0.012
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      },
+      {
+        "model": "scripted-fixture",
+        "answers": {
+          "owner_team": {
+            "type": "choice",
+            "choice": "platform",
+            "confidence": 0.95,
+            "probabilities": {
+              "payments": 0.01666667,
+              "platform": 0.95,
+              "security": 0.01666667,
+              "support": 0.01666667
+            }
+          },
+          "severity": {
+            "type": "choice",
+            "choice": "high",
+            "confidence": 0.9,
+            "probabilities": {
+              "low": 0.03333333,
+              "medium": 0.03333333,
+              "high": 0.9,
+              "critical": 0.03333333
+            }
+          },
+          "customers_affected": {
+            "type": "noul",
+            "noul": 0.02
+          },
+          "needs_evidence": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "human_takeover": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "next_action": {
+            "type": "choice",
+            "choice": "stop",
+            "confidence": 0.93,
+            "probabilities": {
+              "inspect_logs": 0.014,
+              "check_deployment": 0.014,
+              "check_service_health": 0.014,
+              "page_team": 0.014,
+              "request_human_review": 0.014,
+              "stop": 0.93
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "confirmed-customer-impact",
+    "alert": "Synthetic checkout failures have customer impact.",
+    "tools": {
+      "inspect_logs": {
+        "summary": "Synthetic payment errors increased after a deployment.",
+        "error_rate": 0.12
+      },
+      "check_deployment": {
+        "summary": "Synthetic deployment version example-v2.",
+        "deployment_id": "example-v2"
+      },
+      "check_service_health": {
+        "summary": "Synthetic health probe confirms failed customer checkouts.",
+        "customers_affected": true,
+        "healthy": false
+      }
+    },
+    "responses": [
+      {
+        "model": "scripted-fixture",
+        "answers": {
+          "owner_team": {
+            "type": "choice",
+            "choice": "payments",
+            "confidence": 0.95,
+            "probabilities": {
+              "payments": 0.95,
+              "platform": 0.01666667,
+              "security": 0.01666667,
+              "support": 0.01666667
+            }
+          },
+          "severity": {
+            "type": "choice",
+            "choice": "high",
+            "confidence": 0.9,
+            "probabilities": {
+              "low": 0.03333333,
+              "medium": 0.03333333,
+              "high": 0.9,
+              "critical": 0.03333333
+            }
+          },
+          "customers_affected": {
+            "type": "noul",
+            "noul": 0.95
+          },
+          "needs_evidence": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "human_takeover": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "next_action": {
+            "type": "choice",
+            "choice": "check_service_health",
+            "confidence": 0.96,
+            "probabilities": {
+              "inspect_logs": 0.008,
+              "check_deployment": 0.008,
+              "check_service_health": 0.96,
+              "page_team": 0.008,
+              "request_human_review": 0.008,
+              "stop": 0.008
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      },
+      {
+        "model": "scripted-fixture",
+        "answers": {
+          "owner_team": {
+            "type": "choice",
+            "choice": "payments",
+            "confidence": 0.95,
+            "probabilities": {
+              "payments": 0.95,
+              "platform": 0.01666667,
+              "security": 0.01666667,
+              "support": 0.01666667
+            }
+          },
+          "severity": {
+            "type": "choice",
+            "choice": "high",
+            "confidence": 0.9,
+            "probabilities": {
+              "low": 0.03333333,
+              "medium": 0.03333333,
+              "high": 0.9,
+              "critical": 0.03333333
+            }
+          },
+          "customers_affected": {
+            "type": "noul",
+            "noul": 0.95
+          },
+          "needs_evidence": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "human_takeover": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "next_action": {
+            "type": "choice",
+            "choice": "page_team",
+            "confidence": 0.91,
+            "probabilities": {
+              "inspect_logs": 0.018,
+              "check_deployment": 0.018,
+              "check_service_health": 0.018,
+              "page_team": 0.91,
+              "request_human_review": 0.018,
+              "stop": 0.018
+            }
+          }
+        },
+        "usage": {
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    ]
+  }
+]
