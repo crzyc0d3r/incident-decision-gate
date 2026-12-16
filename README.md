@@ -35,19 +35,7 @@ Open `artifacts/run.html` in a browser. This is a local static audit report, not
 
 ## Architecture
 
-```mermaid
-flowchart TD
-  A[Synthetic alert and fixture tools] --> B[Bounded investigation loop]
-  B --> C[Fixture decisions or explicit Jev request]
-  C --> D[Typed response validation]
-  D --> E{Application policy}
-  E -->|Gather evidence| F[Read local fixture]
-  F --> B
-  E -->|Finish or hand off| G[Audit outcome]
-  E -->|Confirmed impact| H[Simulated page]
-  H --> G
-  G --> I[JSON and escaped HTML report]
-```
+![Incident Decision Gate workflow from Synthetic alert and fixture tools to JSON and escaped HTML report](docs/architecture.svg)
 
 ## Authorization contract
 
@@ -81,7 +69,7 @@ The HTTP adapter follows the [public TypeSafe OpenAPI contract](https://api.type
 
 The live transport was not executed. Request construction and response handling are verified offline. Provider/network/schema failures produce a human-review outcome. **Fixture mode never falls back to a live model.** An unknown fixture identifier is a CLI error.
 
-## CODE MAP
+## Code map
 
 | File | Responsibility and connections |
 | --- | --- |
