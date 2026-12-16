@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="907" height="994" viewBox="0 0 907 994" role="img" aria-labelledby="title description">
+  <title id="title">Incident Decision Gate workflow from Synthetic alert and fixture tools to JSON and escaped HTML report</title>
+  <desc id="description">Synthetic alert and fixture tools → Bounded investigation loop. Bounded investigation loop → Fixture decisions or explicit Jev request. Fixture decisions or explicit Jev request → Typed response validation. Typed response validation → Application policy. Application policy → Read local fixture (Gather evidence). Read local fixture → Bounded investigation loop. Application policy → Audit outcome (Finish or hand off). Application policy → Simulated page (Confirmed impact). Simulated page → Audit outcome. Audit outcome → JSON and escaped HTML report.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
+    <g id="i-file" class="glyph"><path d="M4 10h16l5 6h19v25H4ZM4 22h40M12 31h13"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+    <g id="i-send" class="glyph"><path d="M3 20 44 5 30 44l-9-16ZM21 28 44 5M21 28l-4 12 9-5"/></g>
+    <g id="i-shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+    <g id="i-split" class="glyph"><path d="M5 24h9q9 0 11-8t11-7h7l-6-6m6 6-6 6M14 24q9 0 11 8t11 7h7l-6-6m6 6-6 6"/></g>
+    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
+  </defs>
+  <rect x="1" y="1" width="905" height="992" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M692,76.29 C692,86.53 692,97.81 692,108.69" class="edge-bg"/><path d="M692,76.29 C692,86.53 692,97.81 692,108.69" class="edge"/><polygon class="arrow" points="695.6,108.39 692,118.69 688.39,108.39"/></g>
+    <g class="gray"><path d="M664.57,199.3 C656.45,210.34 647.43,222.59 638.86,234.25" class="edge-bg"/><path d="M664.57,199.3 C656.45,210.34 647.43,222.59 638.86,234.25" class="edge"/><polygon class="arrow" points="641.83,236.3 632.82,242.46 636.02,232.03"/></g>
+    <g class="gray"><path d="M581.3,322.35 C574.96,333.25 567.96,345.29 561.37,356.63" class="edge-bg"/><path d="M581.3,322.35 C574.96,333.25 567.96,345.29 561.37,356.63" class="edge"/><polygon class="arrow" points="564.7,358.08 556.4,365.18 558.46,354.46"/></g>
+    <g class="gray"><path d="M501.12,437.3 C489.52,448.69 476.38,461.61 464.1,473.68" class="edge-bg"/><path d="M501.12,437.3 C489.52,448.69 476.38,461.61 464.1,473.68" class="edge"/><polygon class="arrow" points="466.72,476.16 456.84,480.8 461.66,471.01"/></g>
+    <g class="gray"><path d="M529.05,552.39 C542.78,558.82 556.14,566.32 568,575 585.36,587.72 580.71,600.19 598,613 606.02,618.95 614.76,624.36 623.84,629.26" class="edge-bg"/><path d="M529.05,552.39 C542.78,558.82 556.14,566.32 568,575 585.36,587.72 580.71,600.19 598,613 606.02,618.95 614.76,624.36 623.84,629.26" class="edge"/><polygon class="arrow" points="625.32,625.96 632.87,633.84 622.05,632.39"/></g>
+    <g class="gray"><path d="M752.73,635.51 C762.21,605.41 774,559.8 774,519 774,283.01 774,283.01 774,283.01 774,256.01 759.84,230.56 743.29,210.02" class="edge-bg"/><path d="M752.73,635.51 C762.21,605.41 774,559.8 774,519 774,283.01 774,283.01 774,283.01 774,256.01 759.84,230.56 743.29,210.02" class="edge"/><polygon class="arrow" points="740.74,212.6 736.76,202.44 746.21,207.9"/></g>
+    <g class="gray"><path d="M303.3,537.73 C245.32,553.57 180.27,582.66 145,636 125.52,665.46 127.53,705.95 133.58,737.13" class="edge-bg"/><path d="M303.3,537.73 C245.32,553.57 180.27,582.66 145,636 125.52,665.46 127.53,705.95 133.58,737.13" class="edge"/><polygon class="arrow" points="137.03,736.05 135.73,746.89 129.99,737.61"/></g>
+    <g class="gray"><path d="M402.95,552.16 C395.83,570.21 390.37,592.89 396,613 396.95,616.41 398.17,619.81 399.58,623.16" class="edge-bg"/><path d="M402.95,552.16 C395.83,570.21 390.37,592.89 396,613 396.95,616.41 398.17,619.81 399.58,623.16" class="edge"/><polygon class="arrow" points="402.72,621.36 404.06,632.19 396.26,624.56"/></g>
+    <g class="gray"><path d="M346.24,704.45 C314.01,717.31 276.95,732.11 243.61,745.42" class="edge-bg"/><path d="M346.24,704.45 C314.01,717.31 276.95,732.11 243.61,745.42" class="edge"/><polygon class="arrow" points="245.1,748.71 234.2,749.18 242.43,742.01"/></g>
+    <g class="gray"><path d="M147,819.21 C147,829.27 147,840.55 147,851.51" class="edge-bg"/><path d="M147,819.21 C147,829.27 147,840.55 147,851.51" class="edge"/><polygon class="arrow" points="150.6,851.35 147,861.65 143.39,851.35"/></g>
+    <g class="ink"><rect class="node" x="542" y="0" width="300" height="76" rx="14"/><circle class="well" cx="573" cy="38" r="20"/><use xlink:href="#i-grid" transform="translate(559.8,24.8) scale(.55)"/><text x="713" y="32.5" class="main">Synthetic alert and fixture</text><text x="713" y="55.5" class="main">tools</text></g>
+    <g class="green"><rect class="node" x="556" y="123" width="272" height="76" rx="14"/><circle class="well" cx="587" cy="161" r="20"/><use xlink:href="#i-scale" transform="translate(573.8,147.8) scale(.55)"/><text x="713" y="155.5" class="main">Bounded investigation</text><text x="713" y="178.5" class="main">loop</text></g>
+    <g class="blue"><rect class="node" x="480.5" y="246.01" width="245" height="76" rx="14"/><circle class="well" cx="511.5" cy="284.01" r="20"/><use xlink:href="#i-send" transform="translate(498.3,270.81) scale(.55)"/><text x="624" y="278.51" class="main">Fixture decisions or</text><text x="624" y="301.51" class="main">explicit Jev request</text></g>
+    <g class="violet"><rect class="node" x="383" y="369.01" width="304" height="68" rx="14"/><circle class="well" cx="414" cy="403.01" r="20"/><use xlink:href="#i-shield" transform="translate(400.8,389.81) scale(.55)"/><text x="556" y="409.01" class="main">Typed response validation</text></g>
+    <g class="amber"><rect class="node" x="303.5" y="484" width="233" height="68" rx="14"/><circle class="well" cx="334.5" cy="518" r="20"/><use xlink:href="#i-split" transform="translate(321.3,504.8) scale(.55)"/><text x="441" y="524" class="main">Application policy</text></g>
+    <g class="blue"><rect class="node" x="627.5" y="636" width="227" height="68" rx="14"/><circle class="well" cx="658.5" cy="670" r="20"/><use xlink:href="#i-file" transform="translate(645.3,656.8) scale(.55)"/><text x="762" y="676" class="main">Read local fixture</text></g>
+    <g class="blue"><rect class="node" x="44" y="751" width="206" height="68" rx="14"/><circle class="well" cx="75" cy="785" r="20"/><use xlink:href="#i-stack" transform="translate(61.8,771.8) scale(.55)"/><text x="168" y="791" class="main">Audit outcome</text></g>
+    <g class="blue"><rect class="node" x="324" y="636" width="212" height="68" rx="14"/><circle class="well" cx="355" cy="670" r="20"/><use xlink:href="#i-stack" transform="translate(341.8,656.8) scale(.55)"/><text x="451" y="676" class="main">Simulated page</text></g>
+    <g class="ink"><rect class="node" x="0" y="866" width="294" height="76" rx="14"/><circle class="well" cx="31" cy="904" r="20"/><use xlink:href="#i-bars" transform="translate(17.8,890.8) scale(.55)"/><text x="168" y="898.5" class="main">JSON and escaped HTML</text><text x="168" y="921.5" class="main">report</text></g>
+    <g class="gray"><rect class="pill" x="602" y="579" width="148" height="30" rx="10"/><text x="676" y="599.6" class="badge">Gather evidence</text></g>
+    <g class="gray"><rect class="pill" x="149" y="655" width="158" height="30" rx="10"/><text x="228" y="675.6" class="badge">Finish or hand off</text></g>
+    <g class="gray"><rect class="pill" x="400" y="579" width="162" height="30" rx="10"/><text x="481" y="599.6" class="badge">Confirmed impact</text></g>
+  </g>
+</svg>
